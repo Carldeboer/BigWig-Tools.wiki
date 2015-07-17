@@ -2,7 +2,7 @@ Here are brief descriptions on how to install and use these tools
 
 ### Requirements:
 * Python (2.7)
-* The following python packages: numpy, scipy, sklearn, etc.
+* The following python packages: numpy, scipy, sklearn, matplotlib, bx.bbi/bx.intervals, itertools, argparse, probably others...
 * wigToBigWig from Kent tools (UCSC)
 * chrom.sizes for any genome you plan on working with (see UCSC for format and how to make)
 * 
